@@ -1,5 +1,5 @@
 {% set python_min = "3.11" %}
-{% set version = "5.2.16" %}
+{% set version = "5.2.18" %}
 
 package:
   name: django
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/D/Django/django-{{ version }}.tar.gz
-  sha256: 59ea02020c3136fce14bef0bbece21a10a4febef5eed1c51c22ae468efa22200
+  sha256: 461c5dd06d2ea16bd5ca37d3f46e4def1d6b0fe7588c6f4e2119517bb0af8b2d
 
 build:
   number: 0
